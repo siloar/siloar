@@ -1,4 +1,4 @@
-# Yang Xu
+# XY FUDAN
 
 Software developer building **AI agent tooling**, **MCP bridges**, and **multimodal local-first systems**.
 
