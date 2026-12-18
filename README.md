@@ -1,4 +1,4 @@
-# XY FUDAN
+# XY FDU
 
 Software developer building **AI agent tooling**, **MCP bridges**, and **multimodal local-first systems**.
 
