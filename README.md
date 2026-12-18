@@ -13,7 +13,6 @@ Software developer building **AI agent tooling**, **MCP bridges**, and **multimo
 - **[PalCraft Fusion](https://github.com/adkeb/palcraft-fusion)** — Experimental Palworld × Minecraft bridge featuring AI base management, live storage, native rendering hooks, and MCP tooling.
 - **[FlyCode V2](https://github.com/adkeb/flycode)** — MCP-first local tool bridge for web LLMs: Electron desktop approval console, Streamable HTTP MCP server (`fs.*`, `process.run`, `shell.exec`), policy checks, audit logs, and browser extension.
 - **[DeepSeek VS Code](https://github.com/adkeb/deepseek-vscode)** — VS Code AI coding extension with chat panel, MCP-compatible local tool calling, Python WebSocket bus, and browser bridge.
-- **[CloudPivot](https://github.com/adkeb/cloudpivot)** — Enterprise full-domain AI collaboration platform.
 
 ### Focus
 
