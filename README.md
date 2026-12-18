@@ -8,9 +8,9 @@ Software developer building **AI agent tooling**, **MCP bridges**, and **multimo
 
 ### Selected Projects
 
-- **[TapRead](https://github.com/adkeb/TapRead)** ([Project Page](https://adkeb.github.io/TapRead/)) — Offline + streaming AI English textbook point-and-read pipeline built with PP-DocLayoutV3, PP-OCRv6, XY-Cut++ reading order, an LLM veto gate, Kokoro-82M dual-accent Opus sprites, and a zero-drift Vue 3 SVG reader.
-- **[Harmonize3D](https://github.com/adkeb/Harmonize3D)** — Local 3D-to-image AI rendering agent and workbench combining deterministic Blender white-model structure channels (RGB, depth, normal, edge, mask), Hunyuan3D 2.1, and automated position-lock verification.
-- **[PalCraft Fusion](https://github.com/adkeb/palcraft-fusion)** — Experimental Palworld × Minecraft bridge featuring AI base management, live storage, native rendering hooks, and MCP tooling.
+- **[TapRead](https://github.com/siloar/TapRead)** ([Project Page](https://siloar.github.io/TapRead/)) — Offline + streaming AI English textbook point-and-read pipeline built with PP-DocLayoutV3, PP-OCRv6, XY-Cut++ reading order, an LLM veto gate, Kokoro-82M dual-accent Opus sprites, and a zero-drift Vue 3 SVG reader.
+- **[Harmonize3D](https://github.com/siloar/Harmonize3D)** — Local 3D-to-image AI rendering agent and workbench combining deterministic Blender white-model structure channels (RGB, depth, normal, edge, mask), Hunyuan3D 2.1, and automated position-lock verification.
+- **[PalCraft Fusion](https://github.com/siloar/palcraft-fusion)** — Experimental Palworld × Minecraft bridge featuring AI base management, live storage, native rendering hooks, and MCP tooling.
 
 ### Focus
 
